@@ -58,6 +58,69 @@ names:
 - `nc`：类别数量，这里为 6。
 - `names`：类别名称映射，从 0 到 5 分别对应货箱 1 到 6。
 
+## 训练和测试
+
+### 快速开始
+
+1. 安装依赖：
+```bash
+pip install -r requirements.txt
+```
+
+2. 验证数据集：
+```bash
+python validate_dataset.py
+```
+
+3. 训练模型：
+```bash
+python train.py
+```
+
+4. 测试模型：
+```bash
+python test.py
+```
+
+5. 在测试集上预测：
+```bash
+python predict.py
+```
+
+### 测试结果
+
+训练和测试结果保存在以下目录：
+
+- `runs/detect/num1to6/`: 训练结果
+  - `weights/best.pt`: 最佳模型权重
+  - `results.png`: 训练曲线
+  - `confusion_matrix.png`: 混淆矩阵
+  - `PR_curve.png`: 精确率-召回率曲线
+
+- `runs/detect/predict/`: 预测结果
+  - 带标注的预测图像
+  - 预测标签文件（.txt）
+
+详细说明请参考 [TRAINING_GUIDE.md](TRAINING_GUIDE.md)
+
+## 上传结果到GitHub
+
+### 提交测试结果
+
+```bash
+git add runs/detect/num1to6/
+git add runs/detect/predict/
+git add requirements.txt
+git add validate_dataset.py
+git add train.py
+git add test.py
+git add predict.py
+git add .gitignore
+git add TRAINING_GUIDE.md
+git commit -m "Add training scripts and test results"
+git push origin main
+```
+
 
 
 

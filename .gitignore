@@ -1,0 +1,31 @@
+# 忽略大文件和临时文件
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 训练结果（只保留best.pt，忽略其他）
+runs/detect/*/weights/*.pt
+!runs/detect/*/weights/best.pt
+
+# 临时文件
+*.log
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# 数据集（如果数据集太大）
+# images/
+# labels/
+
+# 模型文件（除了best.pt）
+*.pth
+*.ckpt
