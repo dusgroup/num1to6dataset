@@ -1,0 +1,27 @@
+{
+  "dataset_structure": {
+    "train_images": true,
+    "test_images": true,
+    "train_labels": true,
+    "test_labels": true,
+    "data_yaml": true,
+    "yolov5_dir": true,
+    "yolov5_data_yaml": true
+  },
+  "label_validation": {
+    "total_checked": 40,
+    "valid": 40,
+    "issues": []
+  },
+  "statistics": {
+    "file_counts": {
+      "train_images": 3750,
+      "test_images": 593,
+      "train_labels": 3736,
+      "test_labels": 591
+    },
+    "train_ratio": 86.34584388671426,
+    "test_ratio": 13.654156113285747
+  },
+  "issues": []
+}
