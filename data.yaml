@@ -1,7 +1,10 @@
 # dataset path
-path: /home/x2528/PycharmProjects/YOLOv5/dataset
+path: D:/deepseek/num1to6dataset
 train: images/train
-val: images/test
+val: images/val
+# NOTE: the digitRecognition fork uses the YAML key `test` as the validation split
+# inside the Trainer's test_loader, so point it at the held-out validation split.
+test: images/val
 
 # number of classes
 nc: 6
@@ -14,5 +17,3 @@ names:
   3: huoxiang4
   4: huoxiang5
   5: huoxiang6
-
-
