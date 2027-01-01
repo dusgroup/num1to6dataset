@@ -1,50 +1,8 @@
 {
-  "files": 16,
-  "boxes": 68,
+  "files": 13,
+  "boxes": 65,
   "criterion": "对每个测试框按中心最近匹配同图训练参考框，比较类别编号；发现不一致后用同图训练标签替换。",
   "cases": [
-    {
-      "file": "photo_20250716_152124_005.txt",
-      "wrong_boxes": 1,
-      "details": [
-        {
-          "test_class_id": 5,
-          "reference_class_id": 2,
-          "test_digit": 6,
-          "reference_digit": 3,
-          "x_center": 0.497656,
-          "y_center": 0.7625
-        }
-      ]
-    },
-    {
-      "file": "photo_20250716_152823_005.txt",
-      "wrong_boxes": 1,
-      "details": [
-        {
-          "test_class_id": 3,
-          "reference_class_id": 2,
-          "test_digit": 4,
-          "reference_digit": 3,
-          "x_center": 0.210938,
-          "y_center": 0.770833
-        }
-      ]
-    },
-    {
-      "file": "photo_20250716_152959_001.txt",
-      "wrong_boxes": 1,
-      "details": [
-        {
-          "test_class_id": 0,
-          "reference_class_id": 1,
-          "test_digit": 1,
-          "reference_digit": 2,
-          "x_center": 0.201563,
-          "y_center": 0.544792
-        }
-      ]
-    },
     {
       "file": "photo_20250716_153355_010.txt",
       "wrong_boxes": 5,
@@ -642,6 +600,20 @@
           "y_center": 0.760417
         }
       ]
+    }
+  ],
+  "reference_errors_not_test_errors": [
+    {
+      "file": "photo_20250716_152124_005.txt",
+      "visual_check": "修复前 test 标签与画面数字一致；train 参考标签有1个类别错，因此保留/恢复 test 原标签并把该 train 标签记为参考错误。"
+    },
+    {
+      "file": "photo_20250716_152823_005.txt",
+      "visual_check": "修复前 test 标签与画面数字一致；train 参考标签有1个类别错，因此保留/恢复 test 原标签并把该 train 标签记为参考错误。"
+    },
+    {
+      "file": "photo_20250716_152959_001.txt",
+      "visual_check": "修复前 test 标签与画面数字一致；train 参考标签有1个类别错，因此保留/恢复 test 原标签并把该 train 标签记为参考错误。"
     }
   ]
 }
