@@ -1,0 +1,290 @@
+{
+  "student_id": "2023111049",
+  "before": {
+    "test_images": 591,
+    "matched_test_labels": 578,
+    "missing_labels": 13,
+    "orphan_labels": 13,
+    "malformed_or_out_of_range_files": 39,
+    "semantic_class_error_files": 14,
+    "invalid_objects": 346,
+    "stray_txt_under_images": 16,
+    "details_note": "14 = 首轮1个（类别集合异常）+ 深度语义复核13个（每个文件5个框按2→3→4→5→6→2轮换，共65框）；两轮共66个语义错框。另发现3个训练参考标签各有1框错，但对应测试原标签经看图正确，已在审计中单独记录，不计入测试错误。"
+  },
+  "actions": {
+    "removed_stray_txt_under_images": [
+      "images\\train\\classes.txt",
+      "images\\train\\photo_20250718_003806_028.txt",
+      "images\\train\\photo_20250718_003806_029.txt",
+      "images\\train\\photo_20250718_003806_030.txt",
+      "images\\train\\photo_20250718_003806_031.txt",
+      "images\\train\\photo_20250718_003806_032.txt",
+      "images\\train\\photo_20250718_003806_033.txt",
+      "images\\train\\photo_20250718_003806_034.txt",
+      "images\\train\\photo_20250718_003806_035.txt",
+      "images\\train\\photo_20250718_003806_036.txt",
+      "images\\train\\photo_20250718_003807_037.txt",
+      "images\\train\\photo_20250718_003807_038.txt",
+      "images\\train\\photo_20250718_003807_039.txt",
+      "images\\train\\photo_20250718_003807_040.txt",
+      "images\\test\\classes.txt",
+      "images\\test\\photo_20250718_003806_028.txt"
+    ],
+    "removed_orphan_labels_from_test": [
+      "labels\\test\\photo_20250716_153648_023.txt",
+      "labels\\test\\photo_20250716_153648_024.txt",
+      "labels\\test\\photo_20250716_153648_025.txt",
+      "labels\\test\\photo_20250716_153707_016.txt",
+      "labels\\test\\photo_20250716_153707_017.txt",
+      "labels\\test\\photo_20250716_153707_018.txt",
+      "labels\\test\\photo_20250716_153707_019.txt",
+      "labels\\test\\photo_20250716_153707_020.txt",
+      "labels\\test\\photo_20250716_153707_021.txt",
+      "labels\\test\\photo_20250716_153707_022.txt",
+      "labels\\test\\photo_20250716_153707_023.txt",
+      "labels\\test\\photo_20250716_153708_024.txt",
+      "labels\\test\\photo_20250716_153708_025.txt"
+    ],
+    "repaired_from_same_image_train_label": [
+      "photo_20250716_153030_003.txt",
+      "photo_20250716_153030_004.txt",
+      "photo_20250716_153030_005.txt",
+      "photo_20250716_153040_001.txt",
+      "photo_20250716_153040_002.txt",
+      "photo_20250716_153040_003.txt",
+      "photo_20250716_153040_004.txt",
+      "photo_20250716_153040_005.txt",
+      "photo_20250716_153054_001.txt",
+      "photo_20250716_153054_002.txt",
+      "photo_20250716_153054_003.txt",
+      "photo_20250716_153054_004.txt",
+      "photo_20250716_153055_005.txt",
+      "photo_20250716_153355_010.txt",
+      "photo_20250716_153355_011.txt",
+      "photo_20250716_153355_012.txt",
+      "photo_20250716_153355_013.txt",
+      "photo_20250716_153355_014.txt",
+      "photo_20250716_153355_015.txt",
+      "photo_20250716_153647_016.txt",
+      "photo_20250716_153647_017.txt",
+      "photo_20250716_153647_018.txt",
+      "photo_20250716_153647_019.txt",
+      "photo_20250716_153647_020.txt",
+      "photo_20250716_153647_021.txt",
+      "photo_20250716_153647_022.txt",
+      "photo_20250718_003259_032.txt",
+      "photo_20250718_003804_015.txt",
+      "photo_20250718_003804_016.txt",
+      "photo_20250718_003805_017.txt",
+      "photo_20250718_003805_018.txt",
+      "photo_20250718_003805_019.txt",
+      "photo_20250718_003805_020.txt",
+      "photo_20250718_003805_021.txt",
+      "photo_20250718_003805_022.txt",
+      "photo_20250718_003805_023.txt",
+      "photo_20250718_003805_024.txt",
+      "photo_20250718_003805_025.txt",
+      "photo_20250718_003805_026.txt",
+      "photo_20250718_003806_027.txt",
+      "photo_20250718_004202_006.txt",
+      "photo_20250718_004202_007.txt",
+      "photo_20250718_004202_008.txt",
+      "photo_20250718_004203_009.txt",
+      "photo_20250718_004203_010.txt",
+      "photo_20250718_004203_011.txt",
+      "photo_20250718_004203_012.txt",
+      "photo_20250718_004203_013.txt",
+      "photo_20250718_004203_014.txt",
+      "photo_20250718_004203_015.txt",
+      "photo_20250718_004203_016.txt",
+      "photo_20250718_004203_017.txt",
+      "photo_20250718_004203_018.txt"
+    ],
+    "inserted_manual_annotations": [
+      "photo_20250716_154130_007.txt",
+      "photo_20250716_154130_008.txt",
+      "photo_20250716_154130_009.txt",
+      "photo_20250716_154239_009.txt",
+      "photo_20250716_154417_006.txt",
+      "photo_20250716_154417_007.txt",
+      "photo_20250716_154417_008.txt",
+      "photo_20250716_154417_009.txt",
+      "photo_20250716_154638_006.txt",
+      "photo_20250716_154638_007.txt",
+      "photo_20250716_154638_008.txt",
+      "photo_20250716_154752_001.txt",
+      "photo_20250716_154752_002.txt"
+    ],
+    "second_pass_semantic_files": [
+      "photo_20250716_153355_010.txt",
+      "photo_20250716_153355_011.txt",
+      "photo_20250716_153355_012.txt",
+      "photo_20250716_153355_013.txt",
+      "photo_20250716_153355_014.txt",
+      "photo_20250716_153355_015.txt",
+      "photo_20250716_153647_016.txt",
+      "photo_20250716_153647_017.txt",
+      "photo_20250716_153647_018.txt",
+      "photo_20250716_153647_019.txt",
+      "photo_20250716_153647_020.txt",
+      "photo_20250716_153647_021.txt",
+      "photo_20250716_153647_022.txt"
+    ],
+    "second_pass_semantic_boxes": 65,
+    "second_pass_note": "首轮校验只查格式/范围/类别集合；模型预测人工复核触发第二轮逐位置语义比对，发现13个测试文件65框类别轮换。另有3个参考标签错而测试原标签对，经看图判断后恢复测试标签并记为参考错误。",
+    "reference_label_errors_detected": [
+      {
+        "file": "photo_20250716_152124_005.txt",
+        "visual_check": "修复前 test 标签与画面数字一致；train 参考标签有1个类别错，因此保留/恢复 test 原标签并把该 train 标签记为参考错误。"
+      },
+      {
+        "file": "photo_20250716_152823_005.txt",
+        "visual_check": "修复前 test 标签与画面数字一致；train 参考标签有1个类别错，因此保留/恢复 test 原标签并把该 train 标签记为参考错误。"
+      },
+      {
+        "file": "photo_20250716_152959_001.txt",
+        "visual_check": "修复前 test 标签与画面数字一致；train 参考标签有1个类别错，因此保留/恢复 test 原标签并把该 train 标签记为参考错误。"
+      }
+    ]
+  },
+  "manual_validation_against_duplicate_image_labels": [
+    {
+      "file": "photo_20250716_154130_007.txt",
+      "boxes": 6,
+      "mean_iou": 0.955464,
+      "min_iou": 0.940857,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154130_008.txt",
+      "boxes": 6,
+      "mean_iou": 0.956169,
+      "min_iou": 0.927868,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154130_009.txt",
+      "boxes": 6,
+      "mean_iou": 0.963987,
+      "min_iou": 0.95049,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154239_009.txt",
+      "boxes": 6,
+      "mean_iou": 0.964566,
+      "min_iou": 0.941011,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154417_006.txt",
+      "boxes": 6,
+      "mean_iou": 0.964553,
+      "min_iou": 0.937725,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154417_007.txt",
+      "boxes": 6,
+      "mean_iou": 0.962267,
+      "min_iou": 0.93944,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154417_008.txt",
+      "boxes": 6,
+      "mean_iou": 0.956552,
+      "min_iou": 0.94576,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154417_009.txt",
+      "boxes": 6,
+      "mean_iou": 0.953595,
+      "min_iou": 0.93087,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154638_006.txt",
+      "boxes": 6,
+      "mean_iou": 0.961919,
+      "min_iou": 0.931959,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154638_007.txt",
+      "boxes": 6,
+      "mean_iou": 0.956048,
+      "min_iou": 0.935647,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154638_008.txt",
+      "boxes": 6,
+      "mean_iou": 0.95696,
+      "min_iou": 0.929698,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154752_001.txt",
+      "boxes": 6,
+      "mean_iou": 0.96091,
+      "min_iou": 0.945188,
+      "all_classes_correct": true
+    },
+    {
+      "file": "photo_20250716_154752_002.txt",
+      "boxes": 6,
+      "mean_iou": 0.965991,
+      "min_iou": 0.945982,
+      "all_classes_correct": true
+    }
+  ],
+  "manual_overall": {
+    "files": 13,
+    "boxes": 78,
+    "mean_iou": 0.959922,
+    "min_box_iou": 0.927868
+  },
+  "leakage_audit": {
+    "test_images_with_exact_train_copy": 591,
+    "test_images": 591
+  },
+  "after": {
+    "train": {
+      "images": 4151,
+      "labels": 4151,
+      "boxes": 22041,
+      "classes_0_to_5": {
+        "0": 3675,
+        "1": 3678,
+        "2": 3669,
+        "3": 3670,
+        "4": 3674,
+        "5": 3675
+      },
+      "boxes_per_image": {
+        "1": 572,
+        "3": 1,
+        "5": 2,
+        "6": 3576
+      }
+    },
+    "test": {
+      "images": 591,
+      "labels": 591,
+      "boxes": 3546,
+      "classes_0_to_5": {
+        "0": 591,
+        "1": 591,
+        "2": 591,
+        "3": 591,
+        "4": 591,
+        "5": 591
+      },
+      "boxes_per_image": {
+        "6": 591
+      }
+    }
+  }
+}
