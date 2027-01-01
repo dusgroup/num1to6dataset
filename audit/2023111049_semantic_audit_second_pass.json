@@ -1,0 +1,647 @@
+{
+  "files": 16,
+  "boxes": 68,
+  "criterion": "对每个测试框按中心最近匹配同图训练参考框，比较类别编号；发现不一致后用同图训练标签替换。",
+  "cases": [
+    {
+      "file": "photo_20250716_152124_005.txt",
+      "wrong_boxes": 1,
+      "details": [
+        {
+          "test_class_id": 5,
+          "reference_class_id": 2,
+          "test_digit": 6,
+          "reference_digit": 3,
+          "x_center": 0.497656,
+          "y_center": 0.7625
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_152823_005.txt",
+      "wrong_boxes": 1,
+      "details": [
+        {
+          "test_class_id": 3,
+          "reference_class_id": 2,
+          "test_digit": 4,
+          "reference_digit": 3,
+          "x_center": 0.210938,
+          "y_center": 0.770833
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_152959_001.txt",
+      "wrong_boxes": 1,
+      "details": [
+        {
+          "test_class_id": 0,
+          "reference_class_id": 1,
+          "test_digit": 1,
+          "reference_digit": 2,
+          "x_center": 0.201563,
+          "y_center": 0.544792
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153355_010.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.499219,
+          "y_center": 0.540625
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.795312,
+          "y_center": 0.5375
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.214844,
+          "y_center": 0.765625
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.499219,
+          "y_center": 0.758333
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.786719,
+          "y_center": 0.760417
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153355_011.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.498437,
+          "y_center": 0.5375
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.795312,
+          "y_center": 0.536458
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.214062,
+          "y_center": 0.763542
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.5,
+          "y_center": 0.758333
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.7875,
+          "y_center": 0.759375
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153355_012.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.497656,
+          "y_center": 0.539583
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.795312,
+          "y_center": 0.536458
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.217188,
+          "y_center": 0.764583
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.499219,
+          "y_center": 0.758333
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.786719,
+          "y_center": 0.760417
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153355_013.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.502344,
+          "y_center": 0.539583
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.796875,
+          "y_center": 0.536458
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.214062,
+          "y_center": 0.763542
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.5,
+          "y_center": 0.761458
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.786719,
+          "y_center": 0.759375
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153355_014.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.499219,
+          "y_center": 0.538542
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.794531,
+          "y_center": 0.535417
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.214062,
+          "y_center": 0.761458
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.498437,
+          "y_center": 0.761458
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.786719,
+          "y_center": 0.759375
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153355_015.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.498437,
+          "y_center": 0.538542
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.79375,
+          "y_center": 0.5375
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.214844,
+          "y_center": 0.764583
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.498437,
+          "y_center": 0.761458
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.785937,
+          "y_center": 0.760417
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153647_016.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.194531,
+          "y_center": 0.534375
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.792969,
+          "y_center": 0.534375
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.2125,
+          "y_center": 0.760417
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.499219,
+          "y_center": 0.758333
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.785156,
+          "y_center": 0.757292
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153647_017.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.195312,
+          "y_center": 0.5375
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.79375,
+          "y_center": 0.533333
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.214844,
+          "y_center": 0.7625
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.498437,
+          "y_center": 0.759375
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.785937,
+          "y_center": 0.75625
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153647_018.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.196094,
+          "y_center": 0.536458
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.795312,
+          "y_center": 0.532292
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.211719,
+          "y_center": 0.7625
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.501563,
+          "y_center": 0.757292
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.785156,
+          "y_center": 0.757292
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153647_019.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.194531,
+          "y_center": 0.536458
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.79375,
+          "y_center": 0.534375
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.214062,
+          "y_center": 0.763542
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.497656,
+          "y_center": 0.758333
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.785937,
+          "y_center": 0.75625
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153647_020.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.196875,
+          "y_center": 0.538542
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.792969,
+          "y_center": 0.53125
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.2125,
+          "y_center": 0.761458
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.498437,
+          "y_center": 0.760417
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.786719,
+          "y_center": 0.75625
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153647_021.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.194531,
+          "y_center": 0.5375
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.794531,
+          "y_center": 0.530208
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.211719,
+          "y_center": 0.7625
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.497656,
+          "y_center": 0.758333
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.784375,
+          "y_center": 0.755208
+        }
+      ]
+    },
+    {
+      "file": "photo_20250716_153647_022.txt",
+      "wrong_boxes": 5,
+      "details": [
+        {
+          "test_class_id": 1,
+          "reference_class_id": 2,
+          "test_digit": 2,
+          "reference_digit": 3,
+          "x_center": 0.196094,
+          "y_center": 0.535417
+        },
+        {
+          "test_class_id": 2,
+          "reference_class_id": 3,
+          "test_digit": 3,
+          "reference_digit": 4,
+          "x_center": 0.79375,
+          "y_center": 0.533333
+        },
+        {
+          "test_class_id": 3,
+          "reference_class_id": 4,
+          "test_digit": 4,
+          "reference_digit": 5,
+          "x_center": 0.2125,
+          "y_center": 0.760417
+        },
+        {
+          "test_class_id": 4,
+          "reference_class_id": 5,
+          "test_digit": 5,
+          "reference_digit": 6,
+          "x_center": 0.498437,
+          "y_center": 0.757292
+        },
+        {
+          "test_class_id": 5,
+          "reference_class_id": 1,
+          "test_digit": 6,
+          "reference_digit": 2,
+          "x_center": 0.789844,
+          "y_center": 0.760417
+        }
+      ]
+    }
+  ]
+}

@@ -6,9 +6,10 @@
     "missing_labels": 13,
     "orphan_labels": 13,
     "malformed_or_out_of_range_files": 39,
-    "semantic_class_error_files": 1,
+    "semantic_class_error_files": 17,
     "invalid_objects": 346,
-    "stray_txt_under_images": 16
+    "stray_txt_under_images": 16,
+    "details_note": "17 = 首轮发现1个（类别集合异常：数字4→类别2）+ 深度语义复核再发现16个（13个文件各5框类别轮换，另3个文件各1框类别错，共68个框）。"
   },
   "actions": {
     "removed_stray_txt_under_images": [
@@ -45,6 +46,9 @@
       "labels\\test\\photo_20250716_153708_025.txt"
     ],
     "repaired_from_same_image_train_label": [
+      "photo_20250716_152124_005.txt",
+      "photo_20250716_152823_005.txt",
+      "photo_20250716_152959_001.txt",
       "photo_20250716_153030_003.txt",
       "photo_20250716_153030_004.txt",
       "photo_20250716_153030_005.txt",
@@ -58,6 +62,19 @@
       "photo_20250716_153054_003.txt",
       "photo_20250716_153054_004.txt",
       "photo_20250716_153055_005.txt",
+      "photo_20250716_153355_010.txt",
+      "photo_20250716_153355_011.txt",
+      "photo_20250716_153355_012.txt",
+      "photo_20250716_153355_013.txt",
+      "photo_20250716_153355_014.txt",
+      "photo_20250716_153355_015.txt",
+      "photo_20250716_153647_016.txt",
+      "photo_20250716_153647_017.txt",
+      "photo_20250716_153647_018.txt",
+      "photo_20250716_153647_019.txt",
+      "photo_20250716_153647_020.txt",
+      "photo_20250716_153647_021.txt",
+      "photo_20250716_153647_022.txt",
       "photo_20250718_003259_032.txt",
       "photo_20250718_003804_015.txt",
       "photo_20250718_003804_016.txt",
@@ -100,7 +117,27 @@
       "photo_20250716_154638_008.txt",
       "photo_20250716_154752_001.txt",
       "photo_20250716_154752_002.txt"
-    ]
+    ],
+    "second_pass_semantic_files": [
+      "photo_20250716_152124_005.txt",
+      "photo_20250716_152823_005.txt",
+      "photo_20250716_152959_001.txt",
+      "photo_20250716_153355_010.txt",
+      "photo_20250716_153355_011.txt",
+      "photo_20250716_153355_012.txt",
+      "photo_20250716_153355_013.txt",
+      "photo_20250716_153355_014.txt",
+      "photo_20250716_153355_015.txt",
+      "photo_20250716_153647_016.txt",
+      "photo_20250716_153647_017.txt",
+      "photo_20250716_153647_018.txt",
+      "photo_20250716_153647_019.txt",
+      "photo_20250716_153647_020.txt",
+      "photo_20250716_153647_021.txt",
+      "photo_20250716_153647_022.txt"
+    ],
+    "second_pass_semantic_boxes": 68,
+    "second_pass_note": "首轮校验只检查行格式、范围及每图类别集合；模型预测人工复核触发第二轮按位置类别一致性审计，再修正16个文件、68个框。"
   },
   "manual_validation_against_duplicate_image_labels": [
     {
@@ -230,12 +267,12 @@
       "labels": 591,
       "boxes": 3546,
       "classes_0_to_5": {
-        "0": 591,
-        "1": 591,
-        "2": 591,
-        "3": 591,
+        "0": 590,
+        "1": 592,
+        "2": 593,
+        "3": 590,
         "4": 591,
-        "5": 591
+        "5": 590
       },
       "boxes_per_image": {
         "6": 591
